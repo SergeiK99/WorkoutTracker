@@ -11,5 +11,16 @@ namespace WorkoutTrackerModels
     /// </summary>
     public class WorkoutExercise
     {
+        public Guid Id { get; set; }
+
+        public Guid WorkoutId { get; set; }
+        public Workout Workout { get; set; }
+
+        public Guid ExerciseTypeId { get; set; }
+        public ExerciseType ExerciseType { get; set; }
+
+        public int Order { get; set; }
+
+        public ICollection<WorkoutSet> Sets { get; set; }
     }
 }
